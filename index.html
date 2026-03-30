@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishnu V Nair — Full Stack Developer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./Assets/style.css">
+</head>
+
+<body>
+
+  <!-- Floating shapes -->
+  <div class="shape shape-1"></div>
+  <div class="shape shape-2"></div>
+  <div class="shape shape-3"></div>
+  <div class="shape shape-4"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#hero">Vishnu<span> V </span>Nair</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <a href="mailto:vishnuvnairvl03@gmail.com" class="btn-hire nav-link ms-3 d-none d-lg-block">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="frame position-relative">
+
+    <div class="hero-social">
+      <a href="https://linkedin.com/in/vishnu-v-nair-" target="_blank" title="LinkedIn"><i
+          class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Vishnu-V-Nair" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="mailto:vishnuvnairvl03@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
+      <a href="tel:9846081610" title="Phone"><i class="bi bi-telephone"></i></a>
+    </div>
+    <div class="hero-scroll">scroll down</div>
+    <div class="frame-inner position-absolute">
+      <div class="hero-hello">Hello</div>
+      <h1 class="hero-title">I'm <br><strong>Vishnu V Nair</strong></h1>
+      <p class="hero-sub">A Solution-Driven Full Stack Web Developer adept at building scalable, performant web
+        applications with modern technologies.</p>
+      <a href="#about" class="btn-primary-custom">Learn more</a>
+    </div>
+    <div class="hero-figure-wrap">
+      <img src="./Images/Hero.png" alt="3D Character" class="hero-image position-absolute">
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="frame fade-in">
+    <div class="frame-inner">
+      <div class="sec-label">About me</div>
+      <h2 class="sec-title mb-5">I <span>Design & Develop</span><br>the best websites</h2>
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-3 col-md-4">
+          <div class="about-photo"><img src="./Images/Profile.jpg" alt="Profile" class="img-fluid"></div>
+        </div>
+        <div class="col-lg-9 col-md-8">
+          <div class="about-text">
+            <p class="mb-3">I'm <strong style="color:var(--white)">Vishnu V Nair</strong>, a Full Stack Web Developer
+              based in Kerala, India, specializing in designing and developing scalable, secure, and high-performance
+              web applications. My core expertise lies in the MERN stack (MongoDB, Express.js, React.js, Node.js) and
+              Laravel, where I build robust backend architectures and intuitive, responsive frontend interfaces with a
+              strong focus on usability and performance.</p>
+            <p> I also have strong experience in front-end web development using HTML5, CSS3, Bootstrap, and JavaScript,
+              creating responsive, cross-browser compatible, and pixel-perfect user interfaces with modern UI/UX
+              practices and optimized performance.</p>
+            <p class="mb-4">Currently working as a Backend Developer at <strong style="color:var(--orange)">Techbus,
+                Ernakulam</strong>, I have hands-on experience in architecting RESTful APIs, implementing secure
+              authentication and authorization mechanisms using JWT and OAuth, and optimizing application performance
+              through efficient query design, caching strategies, and code-level improvements. I follow clean
+              architecture principles, MVC patterns, and best practices such as SOLID principles, ensuring maintainable
+              and scalable codebases. I am passionate about developing end-to-end solutions, from database schema design
+              and API development to seamless frontend integration, delivering applications that are both technically
+              efficient and user-centric.</p>
+          </div>
+          <div class="row g-3 mt-2">
+            <div class="col-6 col-sm-3">
+              <div class="stat-box">
+                <div class="stat-num">3+</div>
+                <div class="stat-lbl">Years Experience</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="stat-box">
+                <div class="stat-num">20+</div>
+                <div class="stat-lbl">Projects Done</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="stat-box">
+                <div class="stat-num">2</div>
+                <div class="stat-lbl">Companies</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-3">
+              <div class="stat-box">
+                <div class="stat-num">14+</div>
+                <div class="stat-lbl">Tech Skills</div>
+              </div>
+            </div>
+          </div>
+          <a href="mailto:vishnuvnairvl03@gmail.com" class="btn-primary-custom mt-4 d-inline-block">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS - MODERN GRID STYLE ===== -->
+  <section id="skills" class="frame fade-in">
+    <div class="frame-inner">
+      <div class="sec-label">My skills</div>
+      <h2 class="sec-title mb-5">Technologies I Use</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML5</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS3</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🎯</div>
+          <div class="skill-name">Bootstrap</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">⚛️</div>
+          <div class="skill-name">React.js</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🔄</div>
+          <div class="skill-name">AJAX</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🐘</div>
+          <div class="skill-name">PHP</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🚀</div>
+          <div class="skill-name">Laravel</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🟢</div>
+          <div class="skill-name">Node.js</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">📡</div>
+          <div class="skill-name">Express.js</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">UI/UX Design</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🔌</div>
+          <div class="skill-name">REST APIs</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🔐</div>
+          <div class="skill-name">JWT Auth</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🍃</div>
+          <div class="skill-name">MongoDB</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">MySQL</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">📝</div>
+          <div class="skill-name">Git</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">📬</div>
+          <div class="skill-name">Postman</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🖌️</div>
+          <div class="skill-name">Photoshop</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">Canva</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="frame fade-in">
+    <div class="frame-inner">
+      <div class="sec-label">Career</div>
+      <h2 class="sec-title mb-5">Work Experience</h2>
+      <div class="position-relative ps-5">
+        <div class="exp-line"></div>
+
+        <!-- Job 1 -->
+        <div class="mb-4 position-relative">
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="d-flex flex-wrap justify-content-between align-items-start mb-2 gap-2">
+              <div>
+                <div class="exp-role">Backend Developer</div>
+                <div class="exp-company">Techbus Tech Solutions</div>
+              </div>
+              <div class="text-end">
+                <div class="exp-date"><i class="bi bi-calendar3 me-1"></i>01/2026 – Present</div>
+                <div class="exp-loc"><i class="bi bi-geo-alt me-1"></i>Ernakulam, Kerala</div>
+              </div>
+            </div>
+            <ul>
+              <li>Built scalable & secure backend systems</li>
+              <li>Optimized database & application performance</li>
+              <li>Delivered end-to-end features & integrations</li>
+              <li>Implemented clean architecture & maintainable code practices</li>
+              <li>Developed RESTful API documentation & versioning</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="mb-4 position-relative">
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="d-flex flex-wrap justify-content-between align-items-start mb-2 gap-2">
+              <div>
+                <div class="exp-role">Full Stack Web Developer</div>
+                <div class="exp-company">Cisoft Technologies</div>
+              </div>
+              <div class="text-end">
+                <div class="exp-date"><i class="bi bi-calendar3 me-1"></i>05/2024 – 12/2025</div>
+                <div class="exp-loc"><i class="bi bi-geo-alt me-1"></i>Kannur, Kerala</div>
+              </div>
+            </div>
+            <ul>
+              <li>Developed responsive & user-friendly web applications (HTML, CSS, JS, Bootstrap)</li>
+              <li>Built and integrated robust backend systems</li>
+              <li>Optimized performance and application efficiency</li>
+              <li>Implemented SEO & accessibility best practices</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="position-relative">
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="d-flex flex-wrap justify-content-between align-items-start mb-2 gap-2">
+              <div>
+                <div class="exp-role">MERN Stack Development <span
+                    style="color:var(--muted);font-weight:400;font-size:0.82rem">(Internship)</span></div>
+                <div class="exp-company">Entry Elevate</div>
+              </div>
+              <div class="text-end">
+                <div class="exp-date"><i class="bi bi-calendar3 me-1"></i>04/2023 – 03/2024</div>
+                <div class="exp-loc"><i class="bi bi-geo-alt me-1"></i>Ernakulam, Kerala</div>
+              </div>
+            </div>
+            <ul>
+              <li>Built full-stack web applications using MERN</li>
+              <li>Implemented secure authentication & state management</li>
+              <li>Integrated APIs & delivered production-ready features</li>
+              <li>Implemented testing & debugging for reliable applications</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="frame fade-in">
+    <div class="frame-inner">
+      <div class="sec-label">Featured Works</div>
+      <h2 class="sec-title mb-5">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag">Ursuline Convent School, Greater Noida</div>
+            <h5>School Management Website</h5>
+            <p>A dynamic CBSE-affiliated school website featuring modules for admissions, academic curriculum,
+              announcements, achievements, and event galleries.
+            </p>
+            <a href="https://www.ursulinegreaternoida.org/" target="_blank" class="btn-sm-custom">View live <i
+                class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag"> St. Mary's Sr.Sec. School, Bazpur</div>
+            <h5>School Management Website</h5>
+            <p>A dynamic school website with modules for admissions, announcements, and event management, built for
+              seamless content handling.</p>
+            <a href="http://stmaryschoolbzpr.org/" target="_blank" class="btn-sm-custom" rel="noopener noreferrer">View
+              live <i class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag">St. Patrick's School Sr. Sec. school, Jaunpur</div>
+            <h5>School Management Website</h5>
+            <p>A dynamic CBSE-based school website featuring modules for admissions, academic curriculum, announcements,
+              achievements, and event galleries.</p>
+            <a href="https://www.stpatrickschooljnp.org/" target="_blank" class="btn-sm-custom">View live <i
+                class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag">Childcare Bishop Conrad School</div>
+            <h5>School Management Website</h5>
+            <p>Built with structured backend integration, CBSE-oriented content management, and interactive forms for
+              enquiries, ensuring efficient data handling and seamless user experience.</p>
+            <a href="https://www.childcarebcs.org/" target="_blank" class="btn-sm-custom">View live <i
+                class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag">Assisi Convent School, Baheri</div>
+            <h5>School Management Website</h5>
+            <p>A scalable API backend with versioning, documentation, rate limiting, and comprehensive JWT-based
+              authentication system.</p>
+            <a href="https://www.assisiconventschoolbaheri.org/" target="_blank" class="btn-sm-custom">View live <i
+                class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-tag">Educare School ERP Software</div>
+            <h5>School Management System</h5>
+            <p>A comprehensive school ERP with attendance, grades, fee management, and multi-role access control.</p>
+            <a href="#" class="btn-sm-custom">View live <i class="bi bi-arrow-up-right ms-1"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="frame fade-in">
+    <div class="frame-inner">
+      <div class="sec-label">Get a quote</div>
+      <h2 class="sec-title mb-5">Let's Work Together</h2>
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <h6 style="font-family:var(--ff-head);font-size:1rem;margin-bottom:24px;">Contact Information</h6>
+          <div class="contact-detail-row">
+            <div class="c-icon"><i class="bi bi-envelope"></i></div>
+            <div class="c-text"><strong>Email</strong><span>vishnuvnairvl03@gmail.com</span></div>
+          </div>
+          <div class="contact-detail-row">
+            <div class="c-icon"><i class="bi bi-telephone"></i></div>
+            <div class="c-text"><strong>Phone</strong><span>+91 9846081610</span></div>
+          </div>
+          <div class="contact-detail-row">
+            <div class="c-icon"><i class="bi bi-geo-alt"></i></div>
+            <div class="c-text"><strong>Location</strong><span>Ernakulam, Kerala, India</span></div>
+          </div>
+          <div class="contact-detail-row">
+            <div class="c-icon"><i class="bi bi-linkedin"></i></div>
+            <div class="c-text"><strong>LinkedIn</strong><span>linkedin.com/in/vishnu-v-nair-</span></div>
+          </div>
+          <div class="contact-detail-row">
+            <div class="c-icon"><i class="bi bi-github"></i></div>
+            <div class="c-text"><strong>GitHub</strong><span>github.com/Vishnu-V-Nair</span></div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <form id="contactForm" onsubmit="sendEmail(event)">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <input type="text" id="userName" class="form-control form-control-dark" placeholder="Your Full Name"
+                  required>
+              </div>
+              <div class="col-sm-6">
+                <input type="email" id="userEmail" class="form-control form-control-dark"
+                  placeholder="Your Email Address" required>
+              </div>
+              <div class="col-12">
+                <input type="text" id="subject" class="form-control form-control-dark"
+                  placeholder="Subject / Project Type" required>
+              </div>
+              <div class="col-12">
+                <textarea id="message" class="form-control form-control-dark" rows="5" placeholder="Your Message"
+                  required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-send" id="sendBtn">Send message &nbsp;<i
+                    class="bi bi-send"></i></button>
+              </div>
+              <div class="col-12">
+                <div id="formStatus" style="display: none;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2026 <span>Vishnu V Nair</span>. All rights reserved. Built with <span>♥</span> in Kerala, India.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script>
+    // Initialize EmailJS with your public key
+    // To get your keys: 
+    // 1. Go to https://www.emailjs.com/
+    // 2. Sign up for free account
+    // 3. Create an email service (Gmail, Outlook, etc.)
+    // 4. Create an email template
+    // 5. Get your Public Key from Account > API Keys
+    (function () {
+      // Replace with your actual EmailJS Public Key
+      // Example: emailjs.init("abc123xyz456");
+      emailjs.init("YOUR_EMAILJS_PUBLIC_KEY");
+    })();
+
+    async function sendEmail(event) {
+      event.preventDefault();
+
+      const sendBtn = document.getElementById('sendBtn');
+      const formStatus = document.getElementById('formStatus');
+      const form = document.getElementById('contactForm');
+
+      // Get form values
+      const userName = document.getElementById('userName').value;
+      const userEmail = document.getElementById('userEmail').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+
+      // Validate form
+      if (!userName || !userEmail || !subject || !message) {
+        showStatus('Please fill in all fields', 'error');
+        return;
+      }
+
+      if (!userEmail.includes('@') || !userEmail.includes('.')) {
+        showStatus('Please enter a valid email address', 'error');
+        return;
+      }
+
+      // Show loading state
+      sendBtn.disabled = true;
+      sendBtn.innerHTML = 'Sending... <i class="bi bi-hourglass-split"></i>';
+
+      // Prepare template parameters
+      const templateParams = {
+        from_name: userName,
+        from_email: userEmail,
+        subject: subject,
+        message: message,
+        to_email: 'vishnuvnairvl03@gmail.com'
+      };
+
+      try {
+        // Replace with your actual EmailJS credentials
+        // Get these from your EmailJS dashboard
+        const serviceId = "YOUR_SERVICE_ID";     // e.g., "service_abc123"
+        const templateId = "YOUR_TEMPLATE_ID";   // e.g., "template_xyz789"
+
+        const response = await emailjs.send(serviceId, templateId, templateParams);
+
+        // Success
+        showStatus('✅ Message sent successfully! I\'ll get back to you soon.', 'success');
+        form.reset();
+
+      } catch (error) {
+        console.error('Email error:', error);
+        showStatus('❌ Failed to send message. Please try again or email me directly at vishnuvnairvl03@gmail.com', 'error');
+      } finally {
+        // Reset button
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = 'Send message &nbsp;<i class="bi bi-send"></i>';
+
+        // Hide status after 5 seconds
+        setTimeout(() => {
+          formStatus.style.display = 'none';
+        }, 5000);
+      }
+    }
+
+    function showStatus(message, type) {
+      const formStatus = document.getElementById('formStatus');
+      formStatus.style.display = 'block';
+      formStatus.className = `form-alert ${type}`;
+      formStatus.innerHTML = message;
+
+      // Auto-hide after 5 seconds
+      setTimeout(() => {
+        if (formStatus.style.display !== 'none') {
+          formStatus.style.opacity = '0';
+          setTimeout(() => {
+            formStatus.style.display = 'none';
+            formStatus.style.opacity = '1';
+          }, 300);
+        }
+      }, 5000);
+    }
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+    window.addEventListener('scroll', () => {
+      let cur = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) cur = s.id; });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+      });
+    });
+  </script>
+</body>
+
+</html>
