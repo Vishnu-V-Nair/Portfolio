@@ -775,12 +775,10 @@ a {
 
     .hero-image {
         width: 50%;
-        /* 35% of the parent container width */
+        left: 35%;
         height: auto;
         max-width: 500px;
-        /* Maximum size limit */
         min-width: 80px;
-        /* Minimum size limit */
         animation: floatImage 4s ease-in-out infinite;
         filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.3));
     }
